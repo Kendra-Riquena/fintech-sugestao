@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sugestão</title>
+    <link rel="shortcut icon" href="/img/Favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-body-light border-bottom border-success-subtle">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="./index.html">
+                        <img src="./img/Logo.png" alt="Logo Sugestão" class="navbar-img">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="./index.html">Painel</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./pages/Maintenance.html">Perfil</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="./pages/Maintenance.html" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false"> Cadastros </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="./pages/Maintenance.html">Bancos</a></li>
+                                    <li><a class="dropdown-item" href="./pages/Maintenance.html">Receitas</a></li>
+                                    <li><a class="dropdown-item" href="./pages/Maintenance.html">Despesas</a></li>
+                                    <li><a class="dropdown-item" href="./pages/Maintenance.html">Investimentos</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./pages/Maintenance.html">
+                                    <i class="fa-solid fa-door-open"></i>
+                                    Sair
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h1 class="text-center my-4 titulo">Dezembro/2025</h1>
+        </div>
+        <section class="container my-5">
+            <div class="row justify-content-center">
+                <div class="card col-md-6 col-xxl-3 m-1">
+                    <div class="card-body">
+                        <i class="fa-solid fa-hand-holding-dollar card-icon"></i>
+                        <div class="row my-3">
+                            <h5 class="card-title col-6 text-start">Receitas</h5>
+                            <p class="card-text col-6 text-end">R$ 5,000.00</p>
+                        </div>
+                        <div class="text-end">
+                            <a href="./pages/Maintenance.html" class="btn btn-success">Consultar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card col-md-6 col-xxl-3 m-1">
+                    <div class="card-body">
+                        <i class="fa-solid fa-coins card-icon"></i>
+                        <div class="row my-3">
+                            <h5 class="card-title col-6 text-start">Despesas</h5>
+                            <p class="card-text col-6 text-end">R$ 3,000.00</p>
+                        </div>
+                        <div class="text-end">
+                            <a href="./pages/Maintenance.html" class="btn btn-success">Consultar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="card col-md-6 col-xxl-3 m-1 bg-success">
+                    <div class="card-body text-light">
+                        <i class="fa-solid fa-chart-line card-icon"></i>
+                        <div class="row my-3">
+                            <h5 class="card-title col-6 text-start">Saldo Total</h5>
+                            <p class="card-text col-6 text-end">R$ 2,000.00</p>
+                        </div>
+                        <div class="text-end">
+                            <a href="./pages/Maintenance.html" class="btn btn-outline-light">Anteriores</a>
+                            <a href="./pages/Maintenance.html" class="btn btn-light text-success">Ver extrato</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container my-5">
+            <div class="row my-3">
+                <h3 class="col-md-6 table-title text-center">Últimos lançamentos</h3>
+                <div class="dropdown col-md-6 text-center">
+                    <button class="btn btn-outline-success dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        <i class="fa-solid fa-plus"></i>
+                        Novo Lançamento
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="./pages/Maintenance.html">Receita</a></li>
+                        <li><a class="dropdown-item" href="./pages/Maintenance.html">Despesa</a></li>
+                        <li><a class="dropdown-item" href="./pages/Maintenance.html">Investimento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <table class="table table-hover">
+                <thead>
+                    <tr class="table-success">
+                        <th scope="col">Data</th>
+                        <th scope="col">Tipo</th>
+                        <th scope="col">Classif.</th>
+                        <th scope="col">Valor(R$)</th>
+                        <th scope="col">Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">03/12/2025</th>
+                        <td>Receita</td>
+                        <td>Salário</td>
+                        <td>5,000.00</td>
+                        <td>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-pen-to-square"></i></a>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-trash-can"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">01/12/2025</th>
+                        <td>Despesa</td>
+                        <td>Aluguel</td>
+                        <td>2,000.00</td>
+                        <td>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-pen-to-square"></i></a>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-trash-can"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">01/12/2025</th>
+                        <td>Despesa</td>
+                        <td>Parc. Carro</td>
+                        <td>1,000.00</td>
+                        <td>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-pen-to-square"></i></a>
+                            <a href="./pages/Maintenance.html"><i class="fa-regular fa-trash-can"></i></a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="container">
+            <div class="row my-5">
+                <a href="./pages/Maintenance.html" class="link-success col-md-4 text-center">
+                    <i class="fa-solid fa-file-invoice-dollar acoes-icone"></i>
+                    <p>Relatórios</p>
+                </a>
+                <a href="./pages/Maintenance.html" class="link-success col-md-4 text-center">
+                    <i class="fa-solid fa-magnifying-glass acoes-icone"></i>
+                    <p>Consultas</p>
+                </a>
+                <a href="./pages/Maintenance.html" class="link-success col-md-4 text-center">
+                    <i class="fa-solid fa-file-export acoes-icone"></i>
+                    <p>Exportar</p>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container text-center text-success border-top border-success-subtle pt-2">
+            <ul class="d-flex rodape-social justify-content-center mt-2">
+                <li><a href="#"><i class="fa-brands fa-facebook text-success"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-square-instagram text-success"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-square-linkedin text-success"></i></a></li>
+            </ul>
+            <p>&copy; 2025. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

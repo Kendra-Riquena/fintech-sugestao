@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+    --azul: #124170;
+}
+
+body, a {
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+}
+
+main {
+    min-height: 80vh;
+}
+
+.navbar-img {
+    width: 250px;
+}
+
+.img-center {
+    height: 60vh;
+}
+
+.titulo {
+    color: var(--azul);
+    font-weight: 300;
+}
+
+.card-icon {
+    font-size: 2rem;
+}
+
+.card-title {
+    font-weight: 400;
+}
+
+.table-title {
+    color: var(--azul);
+    font-weight: 300;
+}
+
+.acoes-icone {
+    font-size: 2rem;
+}
+
+.rodape-social {
+    list-style: none;
+}
+
+.rodape-social i {
+    font-size: 1.5rem;
+    transition: 1s;
+}
+
+.rodape-social i:hover {
+    transform: scale(1.2);
+}
+
+
